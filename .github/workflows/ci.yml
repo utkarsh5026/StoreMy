@@ -89,7 +89,7 @@ jobs:
           shared-key: "storemy-deps"
           save-if: ${{ github.ref == 'refs/heads/main' }}
       - name: Install cargo-deny & cargo-machete
-        uses: taiki-e/install-action@v2
+        uses: taiki-e/install-action@v2.85.5
         with:
           tool: cargo-deny,cargo-machete
       - name: cargo-deny
@@ -111,7 +111,7 @@ jobs:
           toolchain: ${{ env.RUST_TOOLCHAIN }}
           components: clippy
       - name: Install sccache
-        uses: taiki-e/install-action@v2
+        uses: taiki-e/install-action@v2.85.5
         with:
           tool: sccache
       - name: Cache sccache
@@ -167,7 +167,7 @@ jobs:
         with:
           toolchain: ${{ env.RUST_TOOLCHAIN }}
       - name: Install sccache
-        uses: taiki-e/install-action@v2
+        uses: taiki-e/install-action@v2.85.5
         with:
           tool: sccache
       - name: Cache sccache

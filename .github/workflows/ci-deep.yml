@@ -39,7 +39,7 @@ jobs:
           workspaces: "."
           shared-key: "storemy-deep"
       - name: Install cargo-nextest and cargo-llvm-cov
-        uses: taiki-e/install-action@v2
+        uses: taiki-e/install-action@v2.85.5
         with:
           tool: nextest,cargo-llvm-cov
       - name: Coverage (nextest)
@@ -144,7 +144,7 @@ jobs:
         with:
           toolchain: nightly
       - name: Install cargo-fuzz
-        uses: taiki-e/install-action@v2
+        uses: taiki-e/install-action@v2.85.5
         with:
           tool: cargo-fuzz
       - name: Fuzz smoke (timeboxed)
